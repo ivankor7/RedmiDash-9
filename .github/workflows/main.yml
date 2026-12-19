@@ -1,4 +1,4 @@
-.github/workflows/name: Build RedmiDash APK
+name: Build RedmiDash APK
 
 on:
   push:
