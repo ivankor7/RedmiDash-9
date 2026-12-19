@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.RedmiDash" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:windowBackground">#090C12</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
